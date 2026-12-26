@@ -238,3 +238,12 @@ $ sudo dmesg | grep -iE 'iwl|firmware'
 ```
 - 電源を切ってコンセントを抜いて放電させろ、と言われる → 今回はこれでうまくいった
 - wi-fiの省電力設定を無効にした方がいいとのことで設定変更：`/etc/NetworkManager/conf.d/default-wifi-powersave-on.conf`で`wifi.powersave = 3`（有効）を2（無効）にする
+
+### どのwi-fiにつながっているか知る
+```
+nmcli dev wifi
+```
+```
+IN-USE  BSSID              SSID           MODE      CHAN  RATE        SIGNAL  BARS  SECURITY  
+*       38:F8:5E:0E:77:B1  HUMAX-E77AC-A  インフラ  116   405 Mbit/s  85      ▂▄▆█  WPA1 WPA2 
+```
