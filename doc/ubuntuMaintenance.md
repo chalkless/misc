@@ -250,4 +250,5 @@ IN-USE  BSSID              SSID            MODE      CHAN  RATE        SIGNAL  B
         38:F8:5E:0E:77:E4  HUMAX-E77AC-A   インフラ  116   405 Mbit/s  100     ▂▄▆█  WPA1 WPA2 
         08:10:86:5B:36:B1  aterm-0865be-g  インフラ  11    540 Mbit/s  49      ▂▄__  WPA2      
         08:10:86:5B:36:B3  aterm-0865be-a  インフラ  52    540 Mbit/s  32      ▂▄__  WPA2      
-        FA:8F:CA:6B:32:65  --              インフラ  52    65 Mbit/s   25      ▂___  -- ```
+        FA:8F:CA:6B:32:65  --              インフラ  52    65 Mbit/s   25      ▂___  -- 
+```
